@@ -1,0 +1,32 @@
+# Środowisko wirtualne
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Klucze API i sekrety (KRYTYCZNE!)
+.env
+*.key
+config.ini
+secrets.json
+
+# Dane testowe
+data/
+*.csv
+*.json
+*.xlsx
+
+# Mac śmieci
+.DS_Store
+.AppleDouble
+
+# VS Code
+.vscode/
+
+# Logi
+*.log
+logs/
